@@ -1,10 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowUpRight, BookOpen, BriefcaseBusiness, Download, GraduationCap, Mail, MapPin, Microscope, Phone, Sparkles, UsersRound, ExternalLink, ShieldCheck } from "lucide-react";
 import { bio, profile, education, organizations, research, sourceCv, institutionalIdentitySources } from "@/lib/content";
+import { portraitUrl } from "@/lib/portrait";
 import { InstitutionLogo } from "@/components/site/BrandLogos";
 import { PageHeader, Section, meta } from "@/components/site/Layout";
 
-const portraitUrl = "https://id-preview--d44e39c6-b854-4b9d-b253-6f4221a6890f.lovable.app/__l5e/assets-v1/b89d55e3-b936-45cf-9fe9-a6cfae10c21f/rakhmadi-portrait-updated.png";
 export const Route = createFileRoute("/about")({
   head: () => meta("Tentang Saya — Rakhmadi Rahman", "Profil profesional, pendidikan, pengalaman, keahlian dan arah riset Rakhmadi Rahman, S.T., M.Kom."),
   component: About,
