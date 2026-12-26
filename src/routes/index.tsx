@@ -1,8 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Palette, Code2, Users } from "lucide-react";
-// Lovable-hosted portrait: use absolute URL because /__l5e assets are not served by Vercel.
-const portraitUrl = "https://id-preview--d44e39c6-b854-4b9d-b253-6f4221a6890f.lovable.app/__l5e/assets-v1/b89d55e3-b936-45cf-9fe9-a6cfae10c21f/rakhmadi-portrait-updated.png";
 import { profile } from "@/lib/content";
+import { portraitUrl } from "@/lib/portrait";
 import { BatikAccent, Section, meta } from "@/components/site/Layout";
 import { ProjectVisual } from "@/components/site/VisualCards";
 import { projects } from "@/lib/content";
